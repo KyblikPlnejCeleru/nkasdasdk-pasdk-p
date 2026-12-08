@@ -1,15 +1,16 @@
-/*
+
 console.log("Skript funguje!");
-const test = 90;
-const project = 80;
-const total = (test * 7 + project * 3);
-console.log("Celkové skóre je: " + total);
-const average = total / 10;
-console.log("Průměrná známka je: " + average);
-if (test > 100 || project > 100) {
+const test = Number(prompt("Zadej počet bodů z testu (0-100):"));
+const project = Number(prompt("Zadej počet bodů z projektu (0-100):"));
+
+
+if (test > 100 || project > 100 || test < 0 || project < 0 || !(Number.isNaN(test)) || !(Number.isNaN(project))) {
+    const total = (test * 7 + project * 3);
+    console.log("Celkové skóre je: " + total);
     console.log("Neplatný počet bodů!");
-}
-if (average >= 90) {
+    const average = total / 10;
+    console.log("Průměrná známka je: " + average);
+    if (average >= 90) {
     console.log("Výborně (1)")
 }
 else if (average >= 75) {
@@ -21,6 +22,8 @@ else if (average >= 75) {
 } else {
     console.log("Nedostatečně (5)")
 }
+}
+/*
 const ticketType = prompt("Zadej typ jízdenky (30min, 90min, 24hod):");
 let ticketPrice = 0;
 switch (ticketType) {
@@ -37,8 +40,8 @@ if (ticketPrice > 0) {
     }
 }
 console.log("Typ jizdenky: " + ticketType + ", cena: " + ticketPrice + " Kč");
-*/
 
+*/
 
 /*
 console.log("Script is running!");
@@ -59,7 +62,7 @@ if (extraItems === "0") {
     console.log("Počet dárkových poukazů:", extraItems);
 }
     */
-
+/*
 let balance = 5000;
 const amount = Number(prompt("Kolik vybrat"));
 if (Number.isNaN(amount) || amount <= 0) {
@@ -74,4 +77,4 @@ if (!(Number.isNaN(amount) || amount <= 0) && !(amount > balance) && amount % 20
     balance -= amount;
     console.log("Výběr proběhl úspěšně. Zůstatek: " + balance);
 }
-
+*/
