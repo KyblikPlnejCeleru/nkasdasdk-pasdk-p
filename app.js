@@ -7,7 +7,6 @@ const project = Number(prompt("Zadej počet bodů z projektu (0-100):"));
 if (test > 100 || project > 100 || test < 0 || project < 0 || !(Number.isNaN(test)) || !(Number.isNaN(project))) {
     const total = (test * 7 + project * 3);
     console.log("Celkové skóre je: " + total);
-    console.log("Neplatný počet bodů!");
     const average = total / 10;
     console.log("Průměrná známka je: " + average);
     if (average >= 90) {
